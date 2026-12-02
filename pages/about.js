@@ -3,7 +3,7 @@
         ["Backend & data", "C#", ".NET / ASP.NET Core", "REST API", "SQL / datamodellering", "Entity Framework Core"],
         ["Frontend & mobil", "React", "TypeScript / JavaScript", "HTML / CSS", "React Native / Expo", "Blazor"],
         ["CMS & webbutveckling", "Umbraco CMS 17/18", "Razor", "Sass", "Innehållsmodellering", "Responsiv design"],
-        ["Verktyg & arbetssätt", "Git / GitHub", "Azure DevOps / CI/CD", "Scrum / Kanban", "Testplanering", "Användbarhetstester / felsökning"]
+        ["Verktyg & arbetssätt", "Git / GitHub", "Azure DevOps / CI/CD", "Scrum / Kanban", "Enhetstestning med xUnit", "Testplanering", "Användbarhetstester / felsökning"]
     ];
     document.getElementById("app").innerHTML = `
         <section class="about-intro"><div class="about-text">
@@ -32,14 +32,14 @@
                      Erfarenhet
             </p>
         <h2>
-        Från behov till funktion.
+        Från behov till lösning.
         </h2>
             </div>
-            <article class="experience-card" aria-label="Kommande LIA 2 på Consid i Norrköping">
+            <article class="experience-card" aria-label="Kommande LIA 2 på Vårdaccess i Linköping">
             <div class="experience-card-header">
             <div>
             <p class="experience-company">
-            Consid · Norrköping</p>
+            Vårdaccess · Linköping</p>
             <h3>Fullstack Developer Intern</h3>
             <p class="experience-project">Kommande praktik · LIA 2</p>
             </div>
