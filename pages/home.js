@@ -14,9 +14,9 @@ export function renderHome() {
                 <p class="hero-subtext">
                 Studerar systemutveckling på TUC och har praktisk fullstackerfarenhet från Consid, med målet att fortsätta som junior systemutvecklare.</p>
                 <aside class="lia-summary" aria-label="Career opportunities">
-                    <p class="lia-summary-dates">Graduating June 2027</p>
+                    <p class="lia-summary-dates">Tar Examen June 2027</p>
                     <p class="lia-summary-title">.NET Software Developer | Fullstack Development</p>
-                    <p class="lia-summary-location">Open to Summer Internships &amp; Junior Developer Opportunities</p>
+                    <p class="lia-summary-location">Öppen för sommarpraktik och juniora utvecklarroller</p>
                 </aside>
                 <div class="hero-actions"><a href="#projects" class="btn btn-primary" data-page="projects">Utforska mina projekt →
                 </a>
