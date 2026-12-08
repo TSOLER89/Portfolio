@@ -9,10 +9,10 @@ export function renderHome() {
                 </span>
                 </h1>
                 <p class="hero-description">
-                Jag utvecklar fullstacklösningar med C#, .NET, React och TypeScript, med fokus på samspelet mellan gränssnitt, API, databas och verksamhetens behov.
+              Jag brinner för teknik, kreativitet och utveckling. Med C#, .NET, React och TypeScript skapar jag digitala lösningar och utforskar hur AI, automatisering och modern teknik kan göra skillnad i människors vardag.
                 </p>
                 <p class="hero-subtext">
-                Studerar systemutveckling på TUC och har praktisk fullstackerfarenhet från Consid, med målet att fortsätta som junior systemutvecklare.</p>
+               Jag studerar till systemutvecklare .NET och har praktisk erfarenhet av fullstackutveckling från Consid. Jag tycker om att utforska nya tekniker, utmana mig själv och ser varje nytt projekt som en möjlighet att lära mig, skapa och utvecklas.</p>
                 <aside class="lia-summary" aria-label="Career opportunities">
                     <p class="lia-summary-dates">Tar Examen June 2027</p>
                     <p class="lia-summary-title">.NET Software Developer | Fullstack Development</p>
