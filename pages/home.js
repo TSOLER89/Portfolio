@@ -42,10 +42,10 @@ export function renderHome() {
 
         <section class="home-evidence" aria-labelledby="evidence-title">
             <div class="section-header"><p class="section-kicker">
-            Erfarenhet i praktiken
+            MIN UTVECKLINGSRESA
             </p>
             <h2 id="evidence-title">
-            Teknik med ett tydligt sammanhang.
+            Det jag har lärt mig, byggt och utvecklat.
             </h2>
             </div>
             <div class="evidence-grid">
