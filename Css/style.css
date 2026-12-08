@@ -1164,6 +1164,21 @@ h3 {
     font-size: 1.8rem;
     letter-spacing: -0.03em;
 }
+.experience-status {
+    display: inline-block;
+    padding: 6px 14px;
+    margin-top: 8px;
+    background-color: #e8eee5;
+    color: #4a6741;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.experience-description {
+    margin-top: 16px;
+    line-height: 1.7;
+}
 
 .experience-column ul {
     padding-left: 1.2rem;

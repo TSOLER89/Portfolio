@@ -10,14 +10,17 @@
             <p class="section-kicker">
             Om mig
             </p>
-            <h1>Systemutveckling med förståelse för verksamheten.
+            <h1>En kreativ själ med ett stort teknikintresse.
             </h1>
 
             <p class="about-lead">
-            Jag är Tsoler Hayitian och studerar till systemutvecklare .NET i Linköping, Augusti 2025–Juni 2027.
+            Hej! Jag heter Tsoler Hayitian och studerar till systemutvecklare .NET på TUC Yrkeshögskola i Linköping, med examen i juni 2027.
             </p>
             <p>
-                Jag tycker om att förstå hela flödet, från verksamhetens behov och användargränssnitt till API, affärslogik och databas. Under min LIA på Consid fick jag omsätta det i praktiken genom att utveckla funktioner i ett kundprojekt för byggbranschen.
+
+Jag har alltid uppskattat kreativitet och skapande, och inom programmering har jag hittat ett nytt sätt att uttrycka det. Jag fascineras av hur teknik fungerar, hur olika system samverkar och hur en enkel idé kan utvecklas till något som skapar värde för andra.
+
+Det som driver mig är möjligheten att ständigt lära mig något nytt, lösa problem och utforska framtidens teknik, särskilt inom AI, automatisering och digitalisering.
             </p>
 
             <div class="hero-actions">
@@ -28,25 +31,38 @@
             </div>
         </section>
 
-        <section class="experience-section"><div class="section-header"><p class="section-kicker">
-                     Erfarenhet
-            </p>
-        <h2>
-        Från behov till lösning.
-        </h2>
-            </div>
-            <article class="experience-card" aria-label="Kommande LIA 2 på Vårdaccess i Linköping">
-            <div class="experience-card-header">
+       <section class="experience-section">
+    <div class="section-header">
+        <p class="section-kicker">ERFARENHETER</p>
+        <h2>Erfarenheter som formar mig som utvecklare.</h2>
+    </div>
+
+    <article class="experience-card"
+             aria-label="Kommande LIA 2 på VårdAccess i Linköping">
+
+        <div class="experience-card-header">
             <div>
-            <p class="experience-company">
-            Vårdaccess · Linköping</p>
-            <h3>Fullstack Developer Intern</h3>
-            <p class="experience-project">Kommande praktik · LIA 2</p>
+                <p class="experience-company">
+                    VårdAccess · Linköping
+                </p>
+
+                <h3>Systemutvecklare / Fullstackutvecklare · LIA 2</h3>
+
+                <span class="experience-status">
+                    Kommande praktik
+                </span>
             </div>
-                <span class="experience-date">
-                    December 2026 – May 2027</span>
-            </div>
-            </article>
+
+            <span class="experience-date">
+                December 2026 – maj 2027
+            </span>
+        </div>
+
+        <p class="experience-description">
+            Under min andra praktikperiod kommer jag att arbeta med digitalisering och automatisering inom vården. Jag ser fram emot att utveckla digitala lösningar som förenklar administrativa processer och underlättar personalens vardag, samtidigt som jag får fördjupa mina tekniska kunskaper.
+        </p>
+
+    </article>
             <article class="experience-card">
             <div class="experience-card-header">
             <div>
