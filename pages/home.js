@@ -80,9 +80,11 @@ export function renderHome() {
         <section class="home-contact">
         <div>
         <p class="section-kicker">
-        Nästa steg
+        Med blicken mot framtiden
         </p>
-        <p>Jag tar examen som systemutvecklare .NET i juni 2027 och vill bygga vidare på min erfarenhet av fullstackutveckling och integrationer. Jag söker sommarpraktik, traineeprogram eller en junior utvecklarroll där jag får skapa lösningar som knyter samman gränssnitt, API:er och system och fortsätta växa tillsammans med ett utvecklingsteam.</p>
+        <p>I juni 2027 tar jag examen som systemutvecklare .NET. Jag ser fram emot att fortsätta min utvecklingsresa, fördjupa mina kunskaper inom systemutveckling, AI och automatisering och skapa lösningar som gör skillnad.
+
+Jag hoppas hitta ett team där jag får bidra med mina idéer, lära mig av erfarna utvecklare och växa tillsammans med andra som delar mitt intresse för teknik.</p>
         </div>
         <a href="#contact" data-page="contact" class="btn btn-primary">
         Ta kontakt →
