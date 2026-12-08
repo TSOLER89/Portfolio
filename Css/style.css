@@ -1204,6 +1204,29 @@ h3 {
     margin-bottom: 0.6rem;
 }
 
+.language-section {
+    margin-top: 30px;
+}
+
+.language-section p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.language-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.language-tags span {
+    padding: 8px 16px;
+    background-color: #e8eee5;
+    color: #4a6741;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
 .language-summary {
     margin-top: 1.5rem;
     color: var(--color-text-soft);
