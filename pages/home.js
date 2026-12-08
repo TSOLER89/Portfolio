@@ -14,9 +14,9 @@ export function renderHome() {
                 <p class="hero-subtext">
                Jag studerar till systemutvecklare .NET och har praktisk erfarenhet av fullstackutveckling från Consid. Jag tycker om att utforska nya tekniker, utmana mig själv och ser varje nytt projekt som en möjlighet att lära mig, skapa och utvecklas.</p>
                 <aside class="lia-summary" aria-label="Career opportunities">
-                    <p class="lia-summary-dates">Tar Examen June 2027</p>
-                    <p class="lia-summary-title">.NET Software Developer | Fullstack Development</p>
-                    <p class="lia-summary-location">Öppen för sommarpraktik och juniora utvecklarroller</p>
+                    <p class="lia-summary-dates">Examen i Juni 2027</p>
+                    <p class="lia-summary-title">.NET Developer | Fullstack | AI & Automation</p>
+                    <p class="lia-summary-location">Öppen för traineeprogram, sommarpraktik och juniora utvecklarroller.</p>
                 </aside>
                 <div class="hero-actions"><a href="#projects" class="btn btn-primary" data-page="projects">Utforska mina projekt →
                 </a>
