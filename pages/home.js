@@ -51,15 +51,15 @@ export function renderHome() {
             <div class="evidence-grid">
                 <article><span class="evidence-number">01 / Kundprojekt
                 </span>
-                <h3>Fullstack på Consid</h3>
+                <h3>Fullstackutveckling på Consid</h3>
                 <p>
                 React, TypeScript och .NET 8 i STB Driftportal. API-integrationer, PDF-automatisering och dokumenthantering i SharePoint.
                 </p>
                 <a href="#about" data-page="about">Min erfarenhet →</a></article>
                 <article><span class="evidence-number">02 / Applikationer
                 </span>
-                <h3>Hela flödet i .NET</h3>
-                <p>Från marknadsplatsen NorGyank till JobTrack och TUC Booking System: gränssnitt, affärslogik, API:er och databaser.
+                <h3>Från idé till färdig applikation</h3>
+                <p>Genom mina egna projekt och utbildningen har jag utvecklat lösningar där jag kombinerar frontend, backend, databaser och API:er för att skapa en fungerande och användarvänlig helhet.
                 </p>
                 <a href="#projects" data-page="projects">
                 Se projekten →
@@ -69,7 +69,7 @@ export function renderHome() {
                 <span class="evidence-number">
                 03 / CMS & webb
                 </span>
-                <h3>Innehåll som går att förvalta</h3><p>Umbraco, Razor och Sass i Förening Pixel. Mitt ansvar var sidan Matcher & träningar, med innehållsmodeller och responsiva vyer.
+                <h3>Där design möter funktionalitet</h3><p>Jag tycker om att kombinera teknik och kreativitet för att skapa användarvänliga digitala upplevelser. Genom arbetet med Umbraco, Razor och Sass har jag utvecklat mina kunskaper inom CMS, innehållsmodellering, responsiv design och UX.
                 </p>
                 <a href="#projects" data-page="projects">
                 Se CMS-projektet →
