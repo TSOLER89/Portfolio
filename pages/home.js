@@ -5,7 +5,7 @@ export function renderHome() {
                 <p class="hero-eyebrow">
                 Systemutvecklare .NET · Linköping</p>
                 <h1 class="hero-title">Tsoler Hayitian<span>
-                Från verksamhetens behov till fungerande kod.
+                Från kreativa idéer till meningsfulla lösningar.
                 </span>
                 </h1>
                 <p class="hero-description">
