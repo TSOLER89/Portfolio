@@ -68,7 +68,7 @@ header {
     width: 100%;
     max-width: 1240px;
     margin: auto;
-    padding: 1.3rem 2rem;
+    padding: 1.3rem 2rem 0.25rem;
     background: transparent;
     color: rgb(48, 43, 51);
     gap: 1.5rem;
@@ -103,9 +103,11 @@ header {
 }
 
 /* Optional background music control */
-.nav-music-item {
+.music-controls {
     display: flex;
-    justify-content: center;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 2rem 0.25rem;
 }
 
 .music-toggle {
@@ -113,52 +115,52 @@ header {
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    gap: 8px;
-    min-width: 134px;
+    position: relative;
+    width: 44px;
     height: 44px;
-    padding: 0 12px;
-    margin: -10px 0;
-    border: 1px solid var(--color-primary-light);
-    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 6px;
     color: var(--color-primary);
     background: transparent;
-    font-size: 0.9rem;
-    font-weight: 500;
-    white-space: nowrap;
-    transition: background 0.2s, border-color 0.2s;
+    transition: color 0.25s;
 }
 
-.music-toggle:hover,
-.music-toggle[aria-pressed="true"] {
-    background: var(--color-primary-light);
-    border-color: var(--color-primary);
+.music-toggle:hover {
+    color: var(--color-primary-dark);
 }
 
 .music-note,
 .music-bars {
-    flex-shrink: 0;
-    width: 20px;
-    height: 20px;
+    position: absolute;
+    inset: 8px 6px;
+    width: 32px;
+    height: 28px;
+    transition: opacity 0.35s ease, transform 0.35s ease;
 }
 
 .music-note {
-    font-size: 1.25rem;
-    line-height: 20px;
+    opacity: 1;
 }
 
 .music-bars {
-    display: none;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 3px;
+    opacity: 0;
+    transform: scale(0.85);
 }
 
 .music-toggle.playing .music-note {
-    display: none;
+    opacity: 0;
+    transform: scale(0.85);
 }
 
 .music-toggle.playing .music-bars {
-    display: inline-flex;
+    opacity: 1;
+    transform: scale(1);
 }
 
 .music-bars > span {
@@ -192,6 +194,24 @@ header {
 @keyframes musicEqualizer {
     from { transform: scaleY(0.4); }
     to { transform: scaleY(1); }
+}
+
+.music-wave {
+    opacity: 0.6;
+    animation: musicWave 2.8s ease-in-out infinite alternate;
+}
+
+.music-wave-outer {
+    animation-delay: -1.4s;
+}
+
+.music-toggle.playing .music-wave {
+    animation-play-state: paused;
+}
+
+@keyframes musicWave {
+    from { opacity: 0.45; transform: translateX(-0.5px); }
+    to { opacity: 0.8; transform: translateX(0.5px); }
 }
 
 .music-status {
@@ -1709,10 +1729,6 @@ h3 {
         width: 100%;
     }
 
-    .nav-music-item .music-toggle {
-        margin: 0;
-    }
-
     .nav-links a {
         width: 100%;
         padding: 0.85rem 1rem;
@@ -1870,6 +1886,26 @@ h3 {
     }
 }
 
+@media (max-width: 768px) {
+    .navbar {
+        /* Anchor the dropdown to the whole header, below the music row. */
+        position: static;
+        padding-bottom: 0.25rem;
+    }
+
+    .mobile-menu-toggle {
+        background: var(--color-primary-light);
+    }
+
+    .mobile-menu-toggle span {
+        background: var(--color-text-soft);
+    }
+
+    .music-controls {
+        padding: 0 1rem 0.25rem;
+    }
+}
+
 @media (max-width: 600px) {
     .hero {
         text-align: center;
@@ -1917,7 +1953,8 @@ h3 {
 
 /* Respect the visitor's motion preference. */
 @media (prefers-reduced-motion: reduce) {
-    .music-toggle.playing .music-bars > span {
+    .music-toggle.playing .music-bars > span,
+    .music-wave {
         animation: none;
     }
 

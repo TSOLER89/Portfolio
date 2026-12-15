@@ -4,7 +4,6 @@ export function initMusic() {
     const button = document.getElementById("musicToggle");
     const status = document.getElementById("musicStatus");
     if (!music || !button || !status) return;
-    const text = button.querySelector("[data-music-label]");
 
     function syncState() {
         const playing = !music.paused && !music.ended && !music.error;
@@ -12,7 +11,7 @@ export function initMusic() {
         button.classList.toggle("playing", playing);
         button.setAttribute("aria-pressed", String(playing));
         button.setAttribute("aria-label", label);
-        if (text) text.textContent = label;
+        button.title = label;
     }
 
     for (const event of ["playing", "pause", "ended", "error"]) {
