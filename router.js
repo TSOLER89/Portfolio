@@ -6,10 +6,12 @@ import { renderContact } from "./pages/contact.js";
 export function initRouter() {
     const pages = { home: renderHome, about: renderAbout, projects: renderProjects, contact: renderContact };
     const titles = { home: "Systemutvecklare .NET", about: "Om mig", projects: "Projekt", contact: "Kontakt" };
+    let cleanupPage;
     function loadPage(moveFocus = true) {
         const requested = location.hash.slice(1) || "home";
         const page = Object.hasOwn(pages, requested) ? requested : "home";
-        pages[page]();
+        cleanupPage?.();
+        cleanupPage = pages[page]();
         document.title = `Tsoler Hayitian | ${titles[page]}`;
         document.querySelectorAll(".nav-links [data-page]").forEach(link => {
             if (link.dataset.page === page) link.setAttribute("aria-current", "page");

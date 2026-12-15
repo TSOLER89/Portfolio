@@ -1,6 +1,8 @@
+import { createFloatingLogos } from "../ui/FloatingLogos.js";
+
 export function renderHome() {
     document.getElementById("app").innerHTML = `
-        <section class="hero"><div class="hero-container">
+        <section class="hero"><div class="floating-logos" aria-hidden="true"></div><div class="hero-container">
             <div class="hero-content">
                 <p class="hero-eyebrow">
                 Systemutvecklare .NET · Linköping</p>
@@ -91,4 +93,5 @@ Jag hoppas hitta ett team där jag får bidra med mina idéer, lära mig av erfa
         </a>
         </section>
     `;
+    return createFloatingLogos(document.querySelector("#app .hero"));
 }

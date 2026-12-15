@@ -160,6 +160,29 @@ header {
     background: radial-gradient(at 85% 35%, rgb(239, 220, 228) 0%, transparent 60%), linear-gradient(135deg, rgb(252, 248, 245), rgb(247, 237, 241));
 }
 
+.hero > .floating-logos {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    z-index: 2;
+}
+
+.hero .floating-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    object-fit: contain;
+    opacity: 0.28;
+    transition: opacity 260ms ease;
+}
+
+.hero .floating-logo[hidden] {
+    display: none;
+}
+
 .hero-container {
     position: relative;
     z-index: 5;
