@@ -1442,9 +1442,24 @@ h3 {
     flex: 1;
 }
 
+.contact-email-addresses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.contact-email-addresses > div {
+    min-width: 0;
+}
+
+.contact-email-addresses p {
+    margin-bottom: 0.2rem;
+}
+
 .contact-email-address {
     display: block;
-    margin-bottom: 1rem;
+    margin-bottom: 0;
     color: var(--color-primary-dark);
     font-weight: 600;
     overflow-wrap: anywhere;

@@ -16,8 +16,8 @@ export function renderContact() {
                 </h1>
 
                 <p>
-                    Jag tar examen som systemutvecklare .NET i juni 2027 och vill fortsätta utvecklas inom fullstackutveckling och integrationer.
-                    Hör gärna av dig om sommarpraktik, traineeprogram eller juniora utvecklarroller.
+                    Jag gör just nu LIA 2 och examensarbete hos VårdAccess och tar examen som systemutvecklare .NET i juni 2027.
+                    Mina intresseområden är systemutveckling, fullstack, integrationer och AI.
                 </p>
             </div>
 
@@ -37,7 +37,7 @@ export function renderContact() {
             </div>
                     <div><dt>Ort och arbetsform</dt>
                     <dd>
-                    Fullstackutveckling och integrationer · ${jobSearch.locationPreference}.
+                    ${jobSearch.locationPreference}.
                         </dd>
                     </div>
                 </dl>
@@ -55,16 +55,19 @@ export function renderContact() {
                     <div class="contact-icon" aria-hidden="true">✉</div>
                     <div class="contact-email-content">
                         <h2>E-post</h2>
-                        <p>
-                        Kontakta mig om sommarpraktik, traineeprogram eller juniora utvecklarroller.
-                        </p>
-                        <p>Privat e-post</p>
-                        <a class="contact-email-address" href="mailto:${jobSearch.personalEmail}">${jobSearch.personalEmail}</a>
-                        <p>TUC-e-post (under studietiden)</p>
-                        <a class="contact-email-address" href="mailto:${jobSearch.email}">${jobSearch.email}</a>
+                        <div class="contact-email-addresses">
+                            <div>
+                                <p>Privat e-post</p>
+                                <a class="contact-email-address" href="mailto:${jobSearch.personalEmail}">${jobSearch.personalEmail}</a>
+                            </div>
+                            <div>
+                                <p>TUC-e-post (under studietiden)</p>
+                                <a class="contact-email-address" href="mailto:${jobSearch.email}">${jobSearch.email}</a>
+                            </div>
+                        </div>
                         <div class="contact-email-actions">
-                            <a class="btn btn-secondary" href="mailto:${jobSearch.personalEmail}">Skriv privat e-post</a>
-                            <button type="button" class="btn btn-secondary" data-copy-email>Kopiera privat e-post</button>
+                            <a class="btn btn-secondary" href="mailto:${jobSearch.personalEmail}">Skicka e-post</a>
+                            <button type="button" class="btn btn-secondary" data-copy-email>Kopiera e-postadress</button>
                         </div>
                         <p class="contact-copy-status" data-copy-status role="status" aria-live="polite" aria-atomic="true"></p>
                     </div>
@@ -87,7 +90,7 @@ export function renderContact() {
                         <h2>LinkedIn</h2>
 
                         <p>
-                            Kontakta mig eller se min professionella profil.
+                            Se min professionella profil.
                         </p>
 
                         <span>
