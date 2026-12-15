@@ -41,6 +41,15 @@
                 <li><a href="#about" data-page="about">Om mig</a></li>
                 <li><a href="#projects" data-page="projects">Projekt</a></li>
                 <li><a href="#contact" data-page="contact">Kontakt</a></li>
+                <li class="nav-music-item">
+                    <button class="music-toggle" id="musicToggle" type="button"
+                        aria-label="Spela musik" aria-pressed="false" aria-controls="bgMusic"
+                        title="Lyssna på bakgrundsmusik">
+                        <span class="music-note" aria-hidden="true">♪</span>
+                        <span class="music-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                        <span class="music-label" data-music-label>Spela musik</span>
+                    </button>
+                </li>
             </ul>
 
         </nav>
@@ -48,6 +57,9 @@
 
     <!-- Dynamiskt innehåll laddas här -->
     <main id="app" tabindex="-1"></main>
+
+    <audio id="bgMusic" src="Assets/Musics/PortfoljoMusic.mp3" loop preload="none"></audio>
+    <p class="music-status" id="musicStatus" role="status" aria-live="polite"></p>
 
 
     <footer>

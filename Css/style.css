@@ -102,6 +102,108 @@ header {
     font-size: 0.9rem;
 }
 
+/* Optional background music control */
+.nav-music-item {
+    display: flex;
+    justify-content: center;
+}
+
+.music-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    gap: 8px;
+    min-width: 134px;
+    height: 44px;
+    padding: 0 12px;
+    margin: -10px 0;
+    border: 1px solid var(--color-primary-light);
+    border-radius: 10px;
+    color: var(--color-primary);
+    background: transparent;
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.music-toggle:hover,
+.music-toggle[aria-pressed="true"] {
+    background: var(--color-primary-light);
+    border-color: var(--color-primary);
+}
+
+.music-note,
+.music-bars {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.music-note {
+    font-size: 1.25rem;
+    line-height: 20px;
+}
+
+.music-bars {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.music-toggle.playing .music-note {
+    display: none;
+}
+
+.music-toggle.playing .music-bars {
+    display: inline-flex;
+}
+
+.music-bars > span {
+    width: 3px;
+    height: 12px;
+    border-radius: 999px;
+    background: currentColor;
+    transform-origin: center;
+}
+
+.music-bars > span:nth-child(2) {
+    height: 20px;
+}
+
+.music-bars > span:nth-child(3) {
+    height: 16px;
+}
+
+.music-toggle.playing .music-bars > span {
+    animation: musicEqualizer 0.8s ease-in-out infinite alternate;
+}
+
+.music-toggle.playing .music-bars > span:nth-child(2) {
+    animation-delay: -0.3s;
+}
+
+.music-toggle.playing .music-bars > span:nth-child(3) {
+    animation-delay: -0.5s;
+}
+
+@keyframes musicEqualizer {
+    from { transform: scaleY(0.4); }
+    to { transform: scaleY(1); }
+}
+
+.music-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 /* Mobile menu button and animation */
 .mobile-menu-toggle {
     display: none;
@@ -1607,6 +1709,10 @@ h3 {
         width: 100%;
     }
 
+    .nav-music-item .music-toggle {
+        margin: 0;
+    }
+
     .nav-links a {
         width: 100%;
         padding: 0.85rem 1rem;
@@ -1811,6 +1917,10 @@ h3 {
 
 /* Respect the visitor's motion preference. */
 @media (prefers-reduced-motion: reduce) {
+    .music-toggle.playing .music-bars > span {
+        animation: none;
+    }
+
     *,
     ::before,
     ::after {
