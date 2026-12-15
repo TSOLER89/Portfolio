@@ -95,7 +95,7 @@ Det som driver mig är möjligheten att ständigt lära mig något nytt, lösa p
     </div>
 
     <article class="experience-card"
-             aria-label="Kommande LIA 2 på VårdAccess i Linköping">
+             aria-label="Pågående LIA 2 och examensarbete hos VårdAccess i Linköping">
 
         <div class="experience-card-header">
             <div>
@@ -103,10 +103,10 @@ Det som driver mig är möjligheten att ständigt lära mig något nytt, lösa p
                     VårdAccess · Linköping
                 </p>
 
-                <h3>Systemutvecklare / Fullstackutvecklare · LIA 2</h3>
+                <h3>Systemutvecklare / Fullstackutvecklare · LIA 2 &amp; examensarbete</h3>
 
                 <span class="experience-status">
-                    Kommande praktik
+                    Pågående praktik
                 </span>
             </div>
 
@@ -116,7 +116,7 @@ Det som driver mig är möjligheten att ständigt lära mig något nytt, lösa p
         </div>
 
         <p class="experience-description">
-            Under min andra praktikperiod kommer jag att arbeta med digitalisering och automatisering inom vården. Jag ser fram emot att utveckla digitala lösningar som förenklar administrativa processer och underlättar personalens vardag, samtidigt som jag får fördjupa mina tekniska kunskaper.
+            Under min LIA 2 hos VårdAccess arbetar jag med digitalisering, automatisering, behovsanalys och verksamhetsnära systemutveckling inom vården. Jag genomför även mitt examensarbete hos VårdAccess.
         </p>
 
     </article>
