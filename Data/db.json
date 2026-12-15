@@ -42,6 +42,52 @@
     "links": {}
   },
   {
+    "title": "Melody Lab",
+    "type": "FRONTEND / MUSIK",
+    "image": "Assets/Projects/melody-lab.webp",
+    "imageFit": "contain",
+    "imageFrame": true,
+    "imageAlt": "Melody Labs startsida med ingångar till Creative Mode och Adventure Mode.",
+    "imageWidth": 1831,
+    "imageHeight": 958,
+    "featured": false,
+    "status": "Pågående",
+    "private": true,
+    "description": "En interaktiv musikplattform för barn med digitala instrument, musikkomposition och rytmspel. Musik, kreativitet och pedagogiskt lärande kombineras i nivåbaserade utmaningar.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tone.js",
+      "Web Audio API",
+      "Vitest"
+    ],
+    "screenshots": [],
+    "links": {}
+  },
+  {
+    "title": "WhisperWild",
+    "type": "FRONTEND / 2D",
+    "image": "Assets/Projects/whisper-wild.webp",
+    "imageFit": "contain",
+    "imageFrame": true,
+    "imageAlt": "Skärmbild från WhisperWild.",
+    "imageWidth": 1857,
+    "imageHeight": 937,
+    "featured": false,
+    "status": "Pågående",
+    "private": true,
+    "description": "En interaktiv, ljudresponsiv 2D-applikation för barn där omgivningens ljud påverkar djurens beteende i en animerad naturmiljö. Ljudanalys, animationer och spellogik skapar en engagerande digital upplevelse.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Web Audio API"
+    ],
+    "screenshots": [],
+    "links": {}
+  },
+  {
     "title": "JobTrack - Job Application Tracker",
     "type": "Fullstack / Webb & mobil",
     "featured": false,

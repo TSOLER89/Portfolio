@@ -12,8 +12,7 @@ export function renderProjects() {
                 <h1>Mina projekt</h1>
 
                 <p class="projects-intro">
-                    Ett urval av projekt som visar hur jag arbetar med
-                    frontend, backend, API:er, databaser och mobilutveckling.
+                  Ett urval av projekt som speglar min tekniska och kreativa utveckling inom fullstack, webbutveckling, AI, mobilutveckling och interaktiva digitala upplevelser.
                 </p>
             </div>
 
@@ -343,7 +342,7 @@ function createProjectCard(
         </div>`
         : project.image
             ? `
-                <div class="project-image-wrapper${project.imageFit === 'contain' ? ' project-image-wrapper--contain' : ''}">
+                <div class="project-image-wrapper${project.imageFit === 'contain' ? ' project-image-wrapper--contain' : ''}${project.imageFrame ? ' project-image-wrapper--framed' : ''}">
 
                     <img
                         src="${project.image}"
@@ -355,7 +354,9 @@ function createProjectCard(
 
                 </div>
             `
-            : "";
+            : project.screenshotPending
+                ? `<div class="project-image-wrapper" aria-hidden="true"></div>`
+                : "";
 
 
     /* ========================================
@@ -609,6 +610,12 @@ function createCompactProjectCard(
 ======================================== */
 
 function createProjectLinks(project) {
+
+    if (project.private === true) {
+        return `
+            <p class="project-stage">Privat projekt · Under utveckling</p>
+        `;
+    }
 
     const projectLinks = [];
 
