@@ -124,11 +124,18 @@ header {
     border-radius: 6px;
     color: var(--color-primary);
     background: transparent;
-    transition: color 0.25s;
+    transition: color 0.25s, background-color 0.25s, transform 0.25s;
 }
 
-.music-toggle:hover {
+.music-toggle:hover,
+.music-toggle:focus-visible {
     color: var(--color-primary-dark);
+    background-color: var(--color-primary-light);
+    transform: scale(1.05);
+}
+
+.music-toggle:active {
+    transform: scale(0.96);
 }
 
 .music-note,
@@ -142,6 +149,17 @@ header {
 
 .music-note {
     opacity: 1;
+}
+
+.music-toggle:not(.playing) .music-note {
+    transform-origin: 50% 75%;
+    animation: musicInvite 4.8s ease-in-out infinite;
+}
+
+@keyframes musicInvite {
+    0%, 60%, 100% { transform: translateY(0) rotate(0deg); }
+    72% { transform: translateY(-2px) rotate(-6deg); }
+    84% { transform: translateY(1px) rotate(3deg); }
 }
 
 .music-bars {
@@ -1953,9 +1971,16 @@ h3 {
 
 /* Respect the visitor's motion preference. */
 @media (prefers-reduced-motion: reduce) {
+    .music-toggle:not(.playing) .music-note,
     .music-toggle.playing .music-bars > span,
     .music-wave {
         animation: none;
+    }
+
+    .music-toggle:hover,
+    .music-toggle:focus-visible,
+    .music-toggle:active {
+        transform: none;
     }
 
     *,
